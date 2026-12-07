@@ -173,6 +173,8 @@ export const SOCIOS: Socio[] = [
 
     instagram: "https://www.instagram.com/thayanebarbosa.adv/",
     linkedin: "https://www.linkedin.com/in/thayane-barbosa-8aba79162/",
+    // "Thayane Barbosa - Advogada Especialista em Família e Bancário", conferido em 07/12/2026
+    perfilGoogle: "https://maps.google.com/?cid=6920291698968397284",
     foto: "/fotos/thayane-barbosa-1630b.webp",
     fotoQuadrada: "/fotos/thayane-barbosa-1630b-q.webp",
     fotosPerfil: {
