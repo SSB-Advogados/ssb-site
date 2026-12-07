@@ -33,6 +33,10 @@ export function generateStaticParams() {
 const areasDe = (slugs: string[]) =>
   slugs.map((slug) => AREAS.find((a) => a.slug === slug)!);
 
+/** Nome de uso e nome civil juntos na descrição das fotos: a busca pelo nome
+ *  curto ("Vitor Silvino") e pelo nome inteiro acham a mesma foto. */
+const nomeNaFoto = (s: { nome: string; nomeCompleto: string }) => `${s.nome} (${s.nomeCompleto})`;
+
 const listaEmTexto = (itens: string[]) =>
   itens.length > 1 ? `${itens.slice(0, -1).join(", ")} e ${itens.at(-1)}` : itens[0];
 
@@ -51,7 +55,7 @@ export async function generateMetadata({ params }: PageProps<"/sobre/[slug]">): 
       type: "profile",
       title: `${s.nome} | ${ESCRITORIO.marca}`,
       description: `${s.nomeCompleto}, ${s.oab}. Atuação em ${areas}.`,
-      images: [{ url: s.fotosPerfil.topo, width: 1500, height: 1875, alt: s.nomeCompleto }],
+      images: [{ url: s.fotosPerfil.topo, width: 1500, height: 1875, alt: nomeNaFoto(s) }],
       locale: "pt_BR",
     },
   };
@@ -91,7 +95,7 @@ export default async function PerfilSocio({ params }: PageProps<"/sobre/[slug]">
 
       <TopoEscuro
         foto={s.fotosPerfil.topo}
-        alt={`${s.nomeCompleto}, ${(s.foco?.titulo ?? s.profissao).toLowerCase()}`}
+        alt={`${nomeNaFoto(s)}, ${s.foco?.cargo ?? s.profissao.toLowerCase()} em ${ESCRITORIO.endereco.cidade}`}
         trilha={[{ nome: "Início", href: "/" }, { nome: "Sobre", href: "/sobre" }, { nome: s.nome }]}
       >
         <Rotulo>{s.profissao} · {ESCRITORIO.marca}</Rotulo>
@@ -157,7 +161,7 @@ export default async function PerfilSocio({ params }: PageProps<"/sobre/[slug]">
           {s.fotosPerfil.retrato && (
             <Image
               src={s.fotosPerfil.retrato}
-              alt={`Retrato de ${s.nomeCompleto}`}
+              alt={`Retrato de ${nomeNaFoto(s)}`}
               width={1000}
               height={1250}
               sizes="(max-width: 768px) 100vw, 416px"

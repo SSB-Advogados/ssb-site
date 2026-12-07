@@ -52,6 +52,10 @@ export type Socio = {
   instagram: string;
   /** perfil pessoal no LinkedIn. Só é renderizado quando preenchido. */
   linkedin?: string;
+  /** Perfil da Empresa no Google (link permanente do Maps, com o cid). Entra
+   *  só no sameAs do schema, para o Google ligar o site ao perfil com as
+   *  avaliações. */
+  perfilGoogle?: string;
   /** frentes específicas dentro das áreas. Texto, não link: existem para
    *  mostrar o recorte real de atuação, não para criar página nova. */
   destaques: string[];
@@ -96,6 +100,8 @@ export const SOCIOS: Socio[] = [
 
     instagram: "https://www.instagram.com/vitorsilvino.adv/",
     linkedin: "https://www.linkedin.com/in/vitorsilvino/",
+    // "Vitor Silvino - Advogado Especialista em Direito Patrimonial e Bancário", conferido em 07/12/2026
+    perfilGoogle: "https://maps.google.com/?cid=15843755080577426275",
     foto: "/fotos/vitor-silvino-1993b.webp",
     fotoQuadrada: "/fotos/vitor-silvino-1993b-q.webp",
     fotosPerfil: {

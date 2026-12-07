@@ -55,7 +55,7 @@ export const pessoa = (s: Socio) => ({
   worksFor: { "@id": url("/#escritorio") },
   workLocation: { "@type": "City", name: ESCRITORIO.endereco.cidade },
   knowsAbout: s.areas.map((slug) => AREAS.find((a) => a.slug === slug)!.nome),
-  sameAs: [s.instagram, s.linkedin].filter(Boolean) as string[],
+  sameAs: [s.instagram, s.linkedin, s.perfilGoogle].filter(Boolean) as string[],
   url: perfilUrl(s.slug),
 });
 

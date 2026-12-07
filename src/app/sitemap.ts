@@ -25,6 +25,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: agora,
       changeFrequency: "monthly" as const,
       priority: 0.8,
+      // fotos do perfil no sitemap, para a busca de imagens pelo nome
+      images: [s.fotosPerfil.topo, s.fotosPerfil.retrato, s.foto]
+        .filter(Boolean)
+        .map((f) => `${base}${f}`),
     })),
     ...PAGINAS_LOCAIS.map((l) => ({
       url: `${base}/advogado-bancario/${l.slug}/`,

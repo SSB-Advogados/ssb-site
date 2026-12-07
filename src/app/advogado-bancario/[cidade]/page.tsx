@@ -60,7 +60,7 @@ export default async function AdvogadoBancarioLocal({ params }: PageProps<"/advo
 
       <TopoEscuro
         foto={l.foto ?? vitor.fotosPerfil.topo}
-        alt={`${vitor.nomeCompleto}, advogado bancário em ${l.cidade}`}
+        alt={`${vitor.nome} (${vitor.nomeCompleto}), advogado bancário em ${l.cidade}`}
         trilha={[trilha[0], trilha[1], { nome: l.cidade }]}
       >
         <Rotulo>{nomeExibicao(vitor)} · {vitor.oab}</Rotulo>
