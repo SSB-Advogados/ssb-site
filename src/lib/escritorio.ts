@@ -116,7 +116,9 @@ export const SOCIOS: Socio[] = [
       titulo: "Advogado Patrimonial e Empresarial em Belo Horizonte",
       cargo: "advogado patrimonial e empresarial",
       pagina: { href: "/#atuacao", nome: "Áreas de atuação" },
+      // Família e patrimônio entraram em 15/12/2026, a pedido do Vitor.
       areas: [
+        "familia-e-sucessoes",
         "direito-societario",
         "contratos-empresariais",
         "marcas-e-propriedade-intelectual",
@@ -124,12 +126,17 @@ export const SOCIOS: Socio[] = [
         "direito-bancario",
       ],
       atuacao: [
+        "No patrimonial, cuida do planejamento e da proteção do patrimônio da pessoa e da família, da organização em vida à sucessão.",
+        "Em família, conduz pedidos de exoneração e de revisão de pensão alimentícia e atua, ao lado da Dra. Thayane Barbosa, em divórcio, partilha, guarda e alimentos.",
         "No empresarial, cuida de acordo de sócios, entrada e saída de sócio e dos contratos que sustentam a operação: prestação de serviço, confidencialidade, cessão e licenciamento.",
         "Em propriedade intelectual, conduz o registro de marca e de patente no INPI, da busca de anterioridade ao acompanhamento do pedido.",
         "No tributário, trata dos débitos da empresa e do sócio com o Fisco: transação tributária, parcelamento e defesa na execução fiscal.",
         "Na defesa patrimonial contra o banco, atua do lado de quem é cobrado: empresa, sócio ou avalista executado por cédula de crédito bancário, vítima de fraude bancária e quem enfrenta busca e apreensão de veículo, sempre a partir dos documentos do próprio banco.",
       ],
       destaques: [
+        "Planejamento e proteção patrimonial",
+        "Exoneração e revisão de pensão",
+        "Divórcio, partilha, guarda e alimentos",
         "Acordo de sócios e entrada e saída de sócio",
         "Contratos, confidencialidade e licenciamento",
         "Registro de marca e patente no INPI",
@@ -148,6 +155,7 @@ export const SOCIOS: Socio[] = [
       "Pós-graduação em Propriedade Intelectual, em curso",
     ],
     areas: [
+      "familia-e-sucessoes",
       "direito-societario",
       "contratos-empresariais",
       "marcas-e-propriedade-intelectual",
