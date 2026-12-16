@@ -66,6 +66,23 @@
   color: var(--texto);
 }
 
+/* O contrário da faixa-escura: folha clara fixa, para formulário. Repete os
+   valores do modo claro. Usada na ficha cadastral (/cadastro). */
+.folha-clara {
+  --fundo: var(--ssb-linho);
+  --fundo-elevado: #FFFFFF;
+  --fundo-profundo: #EFEAE1;
+  --texto: var(--ssb-eclipse);
+  --texto-suave: #4E4B47;
+  --acento: #645940;
+  --borda: rgba(30, 32, 34, 0.14);
+  --borda-forte: rgba(121, 108, 82, 0.55);
+  --foco: var(--ssb-noite);
+  background: var(--fundo);
+  color: var(--texto);
+  color-scheme: light;
+}
+
 @theme inline {
   --color-fundo: var(--fundo);
   --color-fundo-elevado: var(--fundo-elevado);

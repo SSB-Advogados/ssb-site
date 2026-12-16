@@ -45,6 +45,9 @@ function mensagem(pathname: string): string {
 
 export function BotaoWhatsApp() {
   const pathname = usePathname() ?? "/";
+  // Na ficha cadastral o botão fixo cobriria os campos no celular. A página tem
+  // o próprio link de ajuda.
+  if (pathname.startsWith("/cadastro")) return null;
   const href = `${ESCRITORIO.whatsapp}?text=${encodeURIComponent(mensagem(pathname))}`;
 
   return (

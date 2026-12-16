@@ -1,0 +1,221 @@
+{
+ "versao": 2,
+ "data": "Dezembro de 2026",
+ "titulo": "Política de Privacidade e Proteção de Dados",
+ "resumo": {
+  "finalidade": "Cadastro da sua ficha de cliente e preparação dos seus documentos, com base no art. 7º, V, da Lei 13.709/2018.",
+  "detalhes": [
+   [
+    "Controlador",
+    "Santos Silvino Sociedade Individual de Advocacia, CNPJ 68.162.083/0001-59."
+   ],
+   [
+    "Acesso",
+    "Equipe do escritório, sob sigilo profissional. Os dados não são vendidos nem usados para publicidade."
+   ],
+   [
+    "Prazo",
+    "Enquanto durar o contrato e pelos prazos legais de guarda. Cadastro não confirmado é apagado em 30 dias."
+   ],
+   [
+    "Registro do aceite",
+    "Data, hora, endereço IP, navegador e a versão do texto aceito ficam guardados como comprovação."
+   ],
+   [
+    "Seus direitos",
+    "Acessar, corrigir ou pedir a eliminação dos dados, conforme o art. 18 da lei, pelo e-mail contato@ssbadvogados.com.br."
+   ]
+  ]
+ },
+ "ciencia": "Li as informações acima e a Política de Privacidade e estou ciente do uso dos meus dados para o cadastro da minha ficha de cliente.",
+ "secoes": [
+  {
+   "titulo": "Quem é responsável pelos seus dados",
+   "blocos": [
+    {
+     "p": "O controlador é Santos Silvino Sociedade Individual de Advocacia, CNPJ 68.162.083/0001-59, com endereço na Av. Raja Gabaglia, 2000, Torre 01, Estoril, Belo Horizonte/MG, CEP 30494-170."
+    },
+    {
+     "p": "O encarregado pelo tratamento de dados é Vitor Silvino. O contato para qualquer assunto desta política é contato@ssbadvogados.com.br."
+    }
+   ]
+  },
+  {
+   "titulo": "Quais dados tratamos, para quê e com que base legal",
+   "blocos": [
+    {
+     "colunas": [
+      "Situação",
+      "Dados",
+      "Finalidade",
+      "Base legal (Lei 13.709/2018)"
+     ],
+     "tabela": [
+      [
+       "Contato",
+       "Nome, telefone, e-mail e o relato enviado pelo WhatsApp, telefone, e-mail ou redes sociais",
+       "Responder e avaliar o atendimento",
+       "Art. 7º, V: procedimentos preliminares a contrato"
+      ],
+      [
+       "Ficha cadastral",
+       "Nome completo, CPF, nacionalidade, estado civil, profissão, WhatsApp, e-mail e endereço",
+       "Cadastrar o cliente, preparar contrato, procuração e declaração e manter contato",
+       "Art. 7º, V: execução de contrato"
+      ],
+      [
+       "Registro do aceite",
+       "Data, hora, endereço IP, navegador e versão da política",
+       "Comprovar a ciência do titular",
+       "Art. 7º, VI: exercício regular de direitos"
+      ],
+      [
+       "Documentos do caso",
+       "Documentos e informações entregues pelo cliente, inclusive dados sensíveis, como os de saúde",
+       "Orientar e defender o cliente",
+       "Art. 7º, VI, e art. 11, II, d: exercício regular de direitos"
+      ],
+      [
+       "Pagamento",
+       "Dados de cobrança e nota fiscal",
+       "Cobrar honorários e cumprir obrigações fiscais",
+       "Art. 7º, II e V: obrigação legal e contrato"
+      ],
+      [
+       "Páginas de anúncio",
+       "Data, página, origem e código do anúncio e dados do navegador",
+       "Medir o resultado dos anúncios",
+       "Art. 7º, IX: legítimo interesse"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Ficha cadastral de cliente",
+   "blocos": [
+    {
+     "p": "O formulário é enviado por link individual, gerado pelo escritório, que vale por 48 horas e aceita um único envio. Depois do envio, o link não exibe os dados informados."
+    },
+    {
+     "p": "Um sócio confere a ficha antes de criar o cadastro. A ficha recusada é apagada. A ficha que não for confirmada em 30 dias também é apagada."
+    },
+    {
+     "p": "O formulário não pede senha, código de verificação nem dados de cartão. Se receber um pedido desse tipo em nome do escritório, não responda e entre em contato pelos canais deste site."
+    }
+   ]
+  },
+  {
+   "titulo": "Registro do aceite",
+   "blocos": [
+    {
+     "p": "No envio da ficha, guardamos a data, a hora, o endereço IP, o navegador e a versão desta política que foi aceita. O registro comprova a ciência do titular e acompanha o cadastro."
+    }
+   ]
+  },
+  {
+   "titulo": "Com quem compartilhamos",
+   "blocos": [
+    {
+     "p": "Os dados não são vendidos nem usados para publicidade de terceiros. São compartilhados somente quando necessário:"
+    },
+    {
+     "lista": [
+      [
+       "Para atuar no caso",
+       "Poder Judiciário, órgãos públicos, cartórios, parte contrária, peritos e advogados parceiros ou correspondentes."
+      ],
+      [
+       "Para atender e guardar documentos",
+       "Google (e-mail, agenda e arquivos), Hostinger (servidor do sistema do escritório), Meta (WhatsApp) e CAUSI (atendimento por WhatsApp)."
+      ],
+      [
+       "Para assinar e cobrar",
+       "ZapSign (assinatura eletrônica), Asaas e InfinitePay (pagamentos) e serviço de contabilidade (nota fiscal)."
+      ],
+      [
+       "Para apoiar o trabalho da equipe",
+       "Ferramenta de inteligência artificial (Claude, da Anthropic), sempre com revisão de um advogado."
+      ],
+      [
+       "Para manter o site",
+       "GitHub (hospedagem), ViaCEP (busca do endereço pelo CEP, que recebe somente o número do CEP) e Google Ads e Google Analytics (medição das páginas de anúncio)."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Dados fora do Brasil",
+   "blocos": [
+    {
+     "p": "O servidor do sistema do escritório fica nos Estados Unidos, e parte dos serviços acima também opera fora do Brasil. Nos dados de clientes, a transferência se apoia no art. 33, IX, da Lei 13.709/2018, por ser necessária à execução do contrato e ao exercício regular de direitos."
+    }
+   ]
+  },
+  {
+   "titulo": "Por quanto tempo guardamos",
+   "blocos": [
+    {
+     "lista": [
+      [
+       "Contato que não se torna cliente",
+       "Até 12 meses do último contato."
+      ],
+      [
+       "Ficha não confirmada",
+       "Até 30 dias."
+      ],
+      [
+       "Cliente, documentos e registro do aceite",
+       "Durante o contrato e pelos prazos legais de guarda aplicáveis à advocacia."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "titulo": "Seus direitos",
+   "blocos": [
+    {
+     "p": "O art. 18 da Lei 13.709/2018 garante confirmar se tratamos os seus dados, acessá-los, corrigi-los, pedir a portabilidade, saber com quem foram compartilhados e pedir a anonimização, o bloqueio ou a eliminação dos que forem desnecessários ou tratados em desacordo com a lei. Quando o tratamento depender de consentimento, ele pode ser revogado."
+    },
+    {
+     "p": "O pedido é feito por contato@ssbadvogados.com.br, sem custo. A eliminação não alcança os dados que a lei obriga ou autoriza a guardar. O titular também pode apresentar reclamação à Autoridade Nacional de Proteção de Dados (ANPD)."
+    }
+   ]
+  },
+  {
+   "titulo": "Segurança",
+   "blocos": [
+    {
+     "p": "O envio é feito por conexão criptografada. O acesso ao sistema é individual, por login e senha, e restrito à equipe do escritório. Incidente que possa causar risco ou dano relevante é comunicado à ANPD e aos titulares, conforme o art. 48 da lei."
+    }
+   ]
+  },
+  {
+   "titulo": "Cookies e anúncios",
+   "blocos": [
+    {
+     "p": "O site guarda no seu navegador a escolha entre tema claro e escuro. As páginas de anúncio usam o Google Ads e o Google Analytics e registram o clique no botão de WhatsApp, com data, página, origem e código do anúncio, para medir o resultado. Os cookies podem ser bloqueados nas configurações do navegador."
+    }
+   ]
+  },
+  {
+   "titulo": "Sigilo profissional",
+   "blocos": [
+    {
+     "p": "As informações do caso são protegidas pelo sigilo profissional do advogado, além desta política."
+    }
+   ]
+  },
+  {
+   "titulo": "Alterações",
+   "blocos": [
+    {
+     "p": "Cada mudança gera uma nova versão, com data. As versões anteriores ficam guardadas, e cada aceite permanece ligado à versão que o titular leu."
+    }
+   ]
+  }
+ ]
+}
