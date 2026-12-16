@@ -1,14 +1,8 @@
 <!doctype html>
 <html lang="pt-BR">
 <head>
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18376309799"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'AW-18376309799');
-</script>
+<!-- Google Ads: a tag só é carregada depois do aceite no aviso de cookies -->
+<script src="/aviso-cookies.js" data-tema="escuro" defer></script>
 
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -416,7 +410,7 @@
 <footer class="rodape">
   <div class="wrap">
     <img src="logo-empilhado.webp" alt="Santos Silvino &amp; Barbosa Advogados" width="360" height="132" loading="lazy" decoding="async">
-    <p><a href="https://ssbadvogados.com.br/">ssbadvogados.com.br</a> · <a href="https://ssbadvogados.com.br/sobre/">Sobre o escritório</a> · <a href="https://ssbadvogados.com.br/politica-de-privacidade/">Política de privacidade</a><br>Santos Silvino &amp; Barbosa Advogados · Av. Raja Gabaglia, 2000, Torre 1, Estoril, Belo Horizonte/MG · contato@ssbadvogados.com.br<br>Conteúdo informativo, que não substitui a análise individual de cada caso.</p>
+    <p><a href="https://ssbadvogados.com.br/">ssbadvogados.com.br</a> · <a href="https://ssbadvogados.com.br/sobre/">Sobre o escritório</a> · <a href="https://ssbadvogados.com.br/politica-de-privacidade/">Política de privacidade</a> · <a href="#" data-cookies-preferencias>Preferências de cookies</a><br>Santos Silvino &amp; Barbosa Advogados · Av. Raja Gabaglia, 2000, Torre 1, Estoril, Belo Horizonte/MG · contato@ssbadvogados.com.br<br>Conteúdo informativo, que não substitui a análise individual de cada caso.</p>
   </div>
 </footer>
 
@@ -434,11 +428,30 @@ var ENDPOINT_RASTREIO = "https://script.google.com/macros/s/AKfycbyQC-ADnnVglFYh
 var GADS_CONVERSAO = "AW-18376309799/5XMgCOHDmIkdEKf4wLpE";    /* conversão do Google Ads. Vazio = não dispara. */
 
 (function(){
-  var CAMPOS = ["gclid","gbraid","wbraid","utm_source","utm_medium","utm_campaign","utm_content","utm_term"];
+  var CODIGOS = ["gclid","gbraid","wbraid"]; /* código do anúncio: só com o aceite no aviso de cookies */
+  var CAMPANHA = ["utm_source","utm_medium","utm_campaign","utm_content","utm_term"];
+  var aceito = false;
   function get(k){try{return sessionStorage.getItem(k)}catch(e){return null}}
   function set(k,v){try{sessionStorage.setItem(k,v)}catch(e){}}
   var qs = new URLSearchParams(location.search);
-  CAMPOS.forEach(function(k){ var v = qs.get(k); if(v) set("ssb_"+k, v); });
+  CAMPANHA.forEach(function(k){ var v = qs.get(k); if(v) set("ssb_"+k, v); });
+  document.addEventListener("ssb:cookies", function(e){
+    aceito = e.detail.aceito;
+    CODIGOS.forEach(function(k){
+      if(aceito){ var v = qs.get(k); if(v) set("ssb_"+k, v); }
+      else { try{ sessionStorage.removeItem("ssb_"+k); }catch(x){} }
+    });
+  });
+  /* sem o aceite, o endereço vai para a planilha só com os dados de campanha */
+  function endereco(u){
+    if(aceito || !u) return u;
+    try{
+      var l = new URL(u), fica = new URLSearchParams();
+      l.searchParams.forEach(function(v,k){ if(/^utm_/.test(k) || k === "gad_campaignid") fica.append(k, v); });
+      var q = fica.toString();
+      return l.origin + l.pathname + (q ? "?" + q : "");
+    }catch(x){ return ""; }
+  }
   var protocolo = get("ssb_protocolo");
   if(!protocolo){ protocolo = String(Date.now()).slice(-6) + String(Math.floor(Math.random()*90+10)); set("ssb_protocolo", protocolo); }
   var link = "https://wa.me/" + WA_NUMERO + "?text=" + encodeURIComponent(WA_TEXTO + " (Atendimento nº " + protocolo + ")");
@@ -447,14 +460,15 @@ var GADS_CONVERSAO = "AW-18376309799/5XMgCOHDmIkdEKf4wLpE";    /* conversão do 
     var enviar = function(){
       if(a.__ssbEnviado) return; a.__ssbEnviado = true;
       setTimeout(function(){ a.__ssbEnviado = false; }, 3000);
-      var d = {protocolo:protocolo, pagina:"lp-busca-apreensao-01", origem_botao:a.getAttribute("data-origem"), data:new Date().toISOString(), url:location.href, referrer:document.referrer};
-      CAMPOS.forEach(function(k){ d[k] = get("ssb_"+k) || ""; });
+      var d = {protocolo:protocolo, pagina:"lp-busca-apreensao-01", origem_botao:a.getAttribute("data-origem"), data:new Date().toISOString(), url:endereco(location.href), referrer:endereco(document.referrer)};
+      CODIGOS.forEach(function(k){ d[k] = aceito ? (get("ssb_"+k) || "") : ""; });
+      CAMPANHA.forEach(function(k){ d[k] = get("ssb_"+k) || ""; });
       if(ENDPOINT_RASTREIO){
         var corpo = JSON.stringify(d), ok = false;
         try{ ok = navigator.sendBeacon(ENDPOINT_RASTREIO, new Blob([corpo],{type:"text/plain"})); }catch(e){}
         if(!ok){ try{ fetch(ENDPOINT_RASTREIO, {method:"POST", mode:"no-cors", keepalive:true, headers:{"Content-Type":"text/plain"}, body:corpo}); }catch(e){} }
       }
-      if(GADS_CONVERSAO && typeof gtag === "function"){ gtag("event","conversion",{send_to:GADS_CONVERSAO, transport_type:"beacon"}); }
+      if(aceito && GADS_CONVERSAO && typeof gtag === "function"){ gtag("event","conversion",{send_to:GADS_CONVERSAO, transport_type:"beacon"}); }
     };
     a.addEventListener("pointerup", enviar);
     a.addEventListener("click", enviar);
