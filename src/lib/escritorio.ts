@@ -53,8 +53,8 @@ export type Socio = {
   /** perfil pessoal no LinkedIn. Só é renderizado quando preenchido. */
   linkedin?: string;
   /** Perfil da Empresa no Google (link permanente do Maps, com o cid). Entra
-   *  só no sameAs do schema, para o Google ligar o site ao perfil com as
-   *  avaliações. */
+   *  no sameAs do schema, para o Google ligar o site ao perfil, e nos links
+   *  da página de avaliações. */
   perfilGoogle?: string;
   /** frentes específicas dentro das áreas. Texto, não link: existem para
    *  mostrar o recorte real de atuação, não para criar página nova. */

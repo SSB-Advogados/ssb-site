@@ -2,6 +2,8 @@ import Image from "next/image";
 import Link from "next/link";
 import { Botao, Rotulo } from "@/components/ui";
 import { BlocosNumerados, ChamadaFinal, Secao } from "@/components/blocos";
+import { NotasNoGoogle, PrintAvaliacao } from "@/components/PrintAvaliacao";
+import { AVALIACOES, AVALIACOES_HOME } from "@/lib/avaliacoes";
 import { AREAS, ESCRITORIO, SOCIOS } from "@/lib/escritorio";
 import { FRENTES, POSICIONAMENTO_SOCIO } from "@/lib/posicionamento";
 import { JsonLd, attorneys, legalService, website } from "@/lib/schema";
@@ -279,6 +281,31 @@ export default function Home() {
         </div>
       </Secao>
 
+      </div>
+
+      {/* Folha clara nos dois temas: o branco dos prints do Google assenta no
+          Linho e grita no Eclipse. */}
+      <section className="folha-clara">
+        <div className="mx-auto max-w-[1200px] px-5 py-20 md:px-8 md:py-28">
+          <div className="grid gap-x-6 gap-y-8 sm:grid-cols-2 lg:grid-cols-3">
+            <div className="sm:col-span-2 lg:col-span-1">
+              <Rotulo>Avaliações</Rotulo>
+              <h2 className="text-h2">O que os clientes dizem sobre nosso trabalho.</h2>
+            </div>
+            <NotasNoGoogle />
+          </div>
+          <ul className="mt-14 grid gap-x-6 gap-y-8 sm:grid-cols-2 lg:grid-cols-3">
+            {AVALIACOES_HOME.map((a) => (
+              <li key={a.id}><PrintAvaliacao avaliacao={a} /></li>
+            ))}
+          </ul>
+          <p className="mt-12">
+            <Botao href="/avaliacoes">Ver as {AVALIACOES.length} avaliações</Botao>
+          </p>
+        </div>
+      </section>
+
+      <div className="mx-auto max-w-[1200px] px-5 md:px-8">
       <ChamadaFinal titulo="Fale com o escritório." />
       </div>
     </>

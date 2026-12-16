@@ -9,6 +9,7 @@ import { BotaoTema } from "@/components/Tema";
 const MENU = [
   { nome: "Áreas de atuação", href: "/areas-de-atuacao" },
   { nome: "Sobre", href: "/sobre" },
+  { nome: "Avaliações", href: "/avaliacoes" },
   { nome: "Conteúdo", href: "/blog" },
 ];
 
@@ -40,11 +41,11 @@ export function Header() {
           />
         </Link>
 
-        <nav aria-label="Principal" className="hidden md:block">
+        <nav aria-label="Principal" className="hidden lg:block">
           <ul className="flex items-center gap-8">
             {MENU.map((i) => (
               <li key={i.href}>
-                <Link href={i.href} className="text-mini hover:text-acento">
+                <Link href={i.href} className="whitespace-nowrap text-mini hover:text-acento">
                   {i.nome}
                 </Link>
               </li>
@@ -52,7 +53,7 @@ export function Header() {
             <li>
               <Link
                 href="/contato"
-                className="inline-flex min-h-11 items-center border border-borda px-5 text-micro uppercase tracking-[0.18em] hover:border-acento hover:text-acento rounded-ssb"
+                className="inline-flex min-h-11 items-center whitespace-nowrap border border-borda px-5 text-micro uppercase tracking-[0.18em] hover:border-acento hover:text-acento rounded-ssb"
               >
                 Entre em contato
               </Link>
@@ -63,7 +64,7 @@ export function Header() {
           </ul>
         </nav>
 
-        <div className="flex items-center gap-3 md:hidden">
+        <div className="flex items-center gap-3 lg:hidden">
         <BotaoTema />
         <button
           type="button"
@@ -84,9 +85,9 @@ export function Header() {
         id="menu-mobile"
         aria-label="Principal, versão para celular"
         hidden={!aberto}
-        className="md:hidden border-t border-borda"
+        className="lg:hidden border-t border-borda"
       >
-        <ul className="mx-auto flex max-w-[1200px] flex-col px-5 py-2">
+        <ul className="mx-auto flex max-w-[1200px] flex-col px-5 py-2 md:px-8">
           {[...MENU, { nome: "Entre em contato", href: "/contato" }].map((i) => (
             <li key={i.href}>
               <Link

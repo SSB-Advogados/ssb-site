@@ -11,7 +11,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const base = `https://${ESCRITORIO.dominio}`;
   const agora = new Date();
 
-  const fixas = ["", "/areas-de-atuacao", "/sobre", "/contato", "/blog", "/politica-de-privacidade", "/aviso-legal"];
+  const fixas = ["", "/areas-de-atuacao", "/sobre", "/avaliacoes", "/contato", "/blog", "/politica-de-privacidade", "/aviso-legal"];
 
   return [
     ...fixas.map((p) => ({

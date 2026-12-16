@@ -4,6 +4,7 @@ import { AREAS, ESCRITORIO, SOCIOS, enderecoEmLinha } from "@/lib/escritorio";
 
 const ESCRITORIO_LINKS = [
   { nome: "Sobre", href: "/sobre" },
+  { nome: "Avaliações", href: "/avaliacoes" },
   { nome: "Conteúdo", href: "/blog" },
   { nome: "Política de privacidade", href: "/politica-de-privacidade" },
   { nome: "Aviso legal", href: "/aviso-legal" },
