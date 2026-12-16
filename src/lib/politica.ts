@@ -6,7 +6,7 @@
  * foi ao ar não se edita: mudança de texto é um arquivo novo, nos dois lados,
  * e o SOCIUS sobe antes.
  */
-import v2 from "@/conteudo-legal/politica-v2.json";
+import v3 from "@/conteudo-legal/politica-v3.json";
 
 export type Bloco = {
   p?: string;
@@ -25,4 +25,4 @@ export type Politica = {
   secoes: { titulo: string; blocos: Bloco[] }[];
 };
 
-export const POLITICA: Politica = v2;
+export const POLITICA: Politica = v3;
