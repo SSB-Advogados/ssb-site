@@ -290,7 +290,7 @@ export function FichaCadastral() {
     <form ref={formulario} noValidate onSubmit={enviar} className="flex flex-col gap-6">
       <div className="border-b border-borda pb-6">
         <h1 className="mb-4 text-h2">Dados para Ficha Cadastral de Cliente</h1>
-        <p className="text-texto-suave">Não pedimos senha, código nem dados de cartão.</p>
+        <p className="text-texto-suave">O preenchimento desta ficha reserva a condição promocional apresentada pelo escritório.</p>
       </div>
 
       {GRUPOS.map((g) => (
@@ -327,6 +327,7 @@ export function FichaCadastral() {
         className="min-h-14 rounded-full bg-acento px-7 font-medium text-fundo transition-colors hover:bg-texto disabled:opacity-60">
         {enviando ? "Enviando" : "Enviar dados"}
       </button>
+      <p className="text-center text-mini text-texto-suave">Este formulário não pede senha, código nem dados de cartão.</p>
       <p className="text-center text-mini">
         <Ajuda texto="Olá, recebi o link da ficha cadastral e preciso de ajuda para preencher.">Precisa de ajuda? Fale com o escritório no WhatsApp</Ajuda>
       </p>
