@@ -54,10 +54,11 @@ export default function PaginaAvaliacoes() {
             <h1 className="text-h1 mb-8 max-w-[13ch] md:text-[4.25rem]">
               O que os <span className="enfase">clientes</span> dizem sobre nosso trabalho.
             </h1>
-            <p className="text-medio text-texto-suave max-w-[34ch]">
-              Prints do Google, como cada pessoa escreveu. Clique em qualquer um
-              para conferir no próprio Google.
+            <p className="font-display text-balance! text-[1.75rem] leading-[1.25]">
+              Atenção, clareza, profissionalismo e acolhimento em cada caso,
+              durante todo o processo.
             </p>
+            <p className="mt-4 text-texto-suave">É assim que nossos clientes nos avaliam.</p>
           </div>
         </div>
       </section>
