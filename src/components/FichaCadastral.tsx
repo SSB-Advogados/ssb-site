@@ -290,7 +290,7 @@ export function FichaCadastral() {
     <form ref={formulario} noValidate onSubmit={enviar} className="flex flex-col gap-6">
       <div className="border-b border-borda pb-6">
         <h1 className="mb-4 text-h2">Dados para Ficha Cadastral de Cliente</h1>
-        <p className="text-texto-suave">O preenchimento desta ficha reserva a condição promocional apresentada pelo escritório.</p>
+        <p className="text-texto-suave">O preenchimento desta ficha reserva a condição promocional pelo prazo de 24 ou 48 horas, conforme apresentado pelo escritório.</p>
       </div>
 
       {GRUPOS.map((g) => (
